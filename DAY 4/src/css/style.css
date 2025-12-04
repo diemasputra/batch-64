@@ -1,0 +1,21 @@
+* {
+  font-family: "Inter", sans-serif;
+}
+
+.btn-primary {
+  background-color: #000 !important;
+}
+
+.back-icon {
+  color: #000 !important;
+}
+
+html body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Courier New", Courier, monospace;
+}
